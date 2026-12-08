@@ -1,66 +1,59 @@
-# Olá, eu sou o Lucas Nascimento de Assis
+# Olá, eu sou Lucas Nascimento de Assis 👋
 
- Atualmente cursando **Análise e Desenvolvimento de Sistemas** no **IBMR — Campus Barra**  
- Em busca de uma oportunidade de **estágio em Tecnologia da Informação**  
+ Estudante de **Análise e Desenvolvimento de Sistemas** no **IBMR — Campus Barra**  
  Rio de Janeiro, RJ  
- Focado em desenvolvimento de sistemas, suporte, dados e soluções digitais  
+ Em busca de uma oportunidade de **estágio em Tecnologia da Informação**  
+ Desenvolvendo projetos e aprimorando conhecimentos em desenvolvimento de software, dados e tecnologia.
 
 ---
 
-##  Sobre mim
+## Sobre mim
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas** e estou construindo minha trajetória na área de **Tecnologia da Informação**.
+Sou estudante de Análise e Desenvolvimento de Sistemas e estou construindo minha trajetória profissional na área de Tecnologia da Informação.
 
-Tenho conhecimentos em **Java, C, lógica de programação, Pacote Office** e inglês intermediário. Atualmente, venho desenvolvendo minhas habilidades técnicas por meio da faculdade, projetos acadêmicos e certificações voltadas para **programação, modelagem de software, sistemas computacionais, segurança da informação e conectividade**.
+Tenho conhecimentos em programação, banco de dados e desenvolvimento web, com contato com tecnologias como Java, Python, SQL, JavaScript, HTML e CSS. Venho aprimorando minhas habilidades por meio dos estudos, projetos práticos e atividades acadêmicas.
 
-Além da área de tecnologia, possuo experiência profissional na **Rede D’Or**, onde atuei com atendimento, suporte operacional, controle de estoque, organização de processos e utilização de sistemas internos. Essa vivência contribuiu para o desenvolvimento de habilidades importantes para a área de TI, como **resolução de problemas, comunicação clara, responsabilidade, atenção aos detalhes, trabalho em equipe e adaptação a novas ferramentas**.
+Também possuo experiência profissional na **Rede D'Or**, onde atuei nas áreas de atendimento e suprimentos, desenvolvendo habilidades como resolução de problemas, organização, comunicação, responsabilidade e trabalho em equipe.
 
-Busco uma oportunidade para aplicar meus conhecimentos, evoluir tecnicamente e contribuir com soluções eficientes para empresas e usuários.
+Busco uma oportunidade de estágio para aplicar meus conhecimentos, adquirir experiência prática e continuar evoluindo profissionalmente na área de tecnologia.
 
 ---
 
-##  Tecmologias e conhecimentos
+## Tecnologias e conhecimentos
 
+**Linguagens e desenvolvimento**
 - Java
+- Python
 - C
-- Lógica de Programação
-- Modelagem de Software
-- Programação de Soluções Computacionais
-- Sistemas Computacionais
-- Segurança da Informação
-- Conectividade e Ambientes Computacionais
-- Pacote office 
-- Inglês Intermediário
-- Controle e organização de informações
-- Adaptação a sistemas internos
+- JavaScript
+- HTML5 e CSS3
+- Lógica de programação
+
+**Banco de dados e ferramentas**
+- SQL
+- Git e GitHub
+- Excel avançado
+- Power BI
+
+**Outros conhecimentos**
+- Modelagem de software
+- Sistemas operacionais e computacionais
+- Segurança da informação
+- Redes e conectividade
+- Pacote Office
+- Inglês intermediário
 
 ---
 
-##  Habilidades profissionais
-
-- Resolução de problemas
-- Comunicação clara
-- Trabalho em equipe
-- Proatividade
-- Organização
-- Atenção aos detalhes
-- Facilidade de aprendizado
-- Adaptação a novas tecnologias
-- Responsabilidade profissional
-- Gestão de demandas
-- Controle e análise de informações
-
----
-
-##  Formação acadêmica
+## Formação acadêmica
 
 **Análise e Desenvolvimento de Sistemas**  
 IBMR — Campus Barra  
-cursando
+Cursando — Previsão de conclusão: dezembro de 2027.
 
 ---
 
-##  Certificações
+## Certificações e conhecimentos acadêmicos
 
 - Modelagem de Software
 - Programação de Soluções Computacionais
@@ -69,15 +62,25 @@ cursando
 
 ---
 
-##  Objetivo profissional
+## Habilidades profissionais
 
-Busco uma oportunidade de **estágio em Tecnologia da Informação**, onde eu possa aplicar meus conhecimentos em programação, suporte, dados e soluções digitais, além de continuar evoluindo como profissional da área de tecnologia.
-
-Meu objetivo é contribuir com soluções eficientes, aprender com profissionais experientes e desenvolver minhas habilidades técnicas e comportamentais em um ambiente colaborativo e inovador.
+- Resolução de problemas
+- Comunicação e trabalho em equipe
+- Organização e atenção aos detalhes
+- Facilidade de aprendizado
+- Adaptação a novas ferramentas e tecnologias
+- Responsabilidade e comprometimento
+- Controle e análise de informações
 
 ---
 
-##  Contato
+## Objetivo profissional
 
- **Email:** lucasnascimernto32@gmail.com  
- **LinkedIn:** linkedin.com/in/lucas-assis-00a954220
+Busco uma oportunidade de **estágio em Tecnologia da Informação**, especialmente nas áreas de desenvolvimento de software, dados ou tecnologia, onde possa aplicar meus conhecimentos, aprender com profissionais experientes e contribuir com soluções eficientes.
+
+---
+
+## Contato
+
+📧 **E-mail:** lucasnascimernto32@gmail.com  
+💼 **LinkedIn:** [Lucas Nascimento](https://linkedin.com/in/lucas-assis-00a954220)  
